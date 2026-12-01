@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Hi, I'm Sravani 👋</h1>
+<h1>Hi, I'm Sravani Bethelly 👋</h1>
 
 <h3>Data Engineer · MS Computer Science @ Wayne State University</h3>
 
@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://github.com/sravanibet"><img src="https://img.shields.io/badge/GitHub-sravanibet-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="mailto:bethellysravani@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:sb.sravanibethelly@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 </div>
@@ -130,5 +130,5 @@
 <hr>
 
 <div align="center">
-  <i>Open to Data Engineering roles</i> · 📧 <a href="mailto:bethellysravani@gmail.com">bethellysravani@gmail.com</a>
+  <i>Open to Data Engineering roles</i> · 📧 <a href="mailto:sb.sravanibethelly@gmail.com">sb.sravanibethelly@gmail.com</a>
 </div>
